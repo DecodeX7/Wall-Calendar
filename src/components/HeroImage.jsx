@@ -13,7 +13,7 @@ const MONTH_IMAGES = {
   July:      "https://images.unsplash.com/photo-1468581264429-2548ef9eb732?w=1200&q=85",
   August:    "https://images.unsplash.com/photo-1504701954957-2010ec3bcec1?w=1200&q=85",
   September: "https://images.unsplash.com/photo-1508739826987-b79cd8b7da12?w=1200&q=85",
-  October:   "https://images.unsplash.com/photo-1509116045154-8d7c77c3c13b?w=1200&q=85",
+  October:   "https://images.unsplash.com/photo-1476041800959-2f6bb412c8ce?w=1200&q=80",
   November:  "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=1200&q=85",
   December:  "https://images.unsplash.com/photo-1467803738586-46b7eb7b16a1?w=1200&q=85",
 };
